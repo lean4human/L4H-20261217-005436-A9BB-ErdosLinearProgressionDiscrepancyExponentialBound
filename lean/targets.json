@@ -9,5 +9,34 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-005436-A9BB-ErdosLinearProgressionDiscrepancyExponentialBound",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "e27ebdb107a0621e8b3feb373367af75b2a4a03ae3511aad4506755ca2c9ff3b",
+      "source": {
+        "revision": "b6f907ffa6a0948c4403c25c197b9523e216719b",
+        "path": "README.md",
+        "sha256": "8493132ce6fc308e18938213624dfa46bce49b13448470a0a00c562967bcebb8",
+        "authors": [
+          "Paul Erdős",
+          "Ronald L. Graham"
+        ],
+        "locator": "Erdős Problems 176, problem statement, first exponential-bound question, the sentence beginning “Is it true that for any”.",
+        "prior_credit": "Erdős and Graham discussed the proportional-threshold variant. Bloom records the universal question as Erdős Problem 176. OpenAI’s superexponential lower bound for the two-color van der Waerden number refutes the universal assertion at the monochromatic endpoint."
+      },
+      "reading": {
+        "en": {
+          "statement": "For every fixed real $c$ with $0<c\\le 1$, does there exist a real constant $C>1$, depending only on $c$, such that $N(k,ck)\\le C^k$ for every integer $k\\ge 1$?",
+          "title": "Exponential interval bound for proportional discrepancy in Erdős Problem 176",
+          "value": "The target asks whether an exponential interval length can force a fixed proportion of imbalance in a two-color arithmetic progression. It includes the monochromatic endpoint."
+        },
+        "zh": {
+          "statement": "对于每个固定实数 $0<c\\le 1$，是否存在仅依赖于 $c$ 的实常数 $C>1$，使得每个整数 $k\\ge 1$ 都满足 $N(k,ck)\\le C^k$？",
+          "title": "埃尔德什第 176 题的等差数列比例偏差指数上界",
+          "value": "这个目标判断指数长度的区间能否迫使某条两色等差数列达到固定比例的偏差，并包含单色端点。"
+        }
+      }
+    }
+  }
 }
